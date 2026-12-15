@@ -1,7 +1,7 @@
 using System.Drawing;
 using System.Windows.Forms;
 
-namespace PdfSikistirici
+namespace PdfKucult
 {
     partial class Form1
     {
