@@ -9,7 +9,7 @@ using PdfSharp.Pdf.Advanced;
 using PdfSharp.Pdf.IO;
 using SkiaSharp;
 
-namespace PdfSikistirici
+namespace Pdfkucult
 {
     public partial class Form1 : Form
     {
@@ -139,7 +139,7 @@ namespace PdfSikistirici
                     string dosyaAdi = Path.GetFileName(mevcutDosya);
                     string kaynakKlasor = Path.GetDirectoryName(mevcutDosya);
 
-                    string hedefKlasor = Path.Combine(kaynakKlasor, "Sikistirilmis_PDFler");
+                    string hedefKlasor = Path.Combine(kaynakKlasor, Kucultulmus_PDFler");
                     Directory.CreateDirectory(hedefKlasor);
                     string hedefDosya = Path.Combine(hedefKlasor, dosyaAdi);
 
@@ -179,7 +179,7 @@ namespace PdfSikistirici
             btnSikistir.Enabled = true;
             btnDosyaSec.Enabled = true;
             btnKlasorSec.Enabled = true;
-            MessageBox.Show("Sıkıştırma tamamlandı!\nDosyalar kaynak dizindeki 'Sikistirilmis_PDFler' klasörüne kaydedildi.", "Tamamlandı", MessageBoxButtons.OK, MessageBoxIcon.Information);
+            MessageBox.Show("Sıkıştırma tamamlandı!\nDosyalar kaynak dizindeki 'Kucultulmus_PDFler' klasörüne kaydedildi.", "Tamamlandı", MessageBoxButtons.OK, MessageBoxIcon.Information);
         }
 
         private void PdfSikistir(string kaynakYol, string hedefYol, int kalite, int maxBoyut)
