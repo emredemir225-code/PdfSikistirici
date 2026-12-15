@@ -1,7 +1,7 @@
 using System;
 using System.Windows.Forms;
 
-namespace PdfKücült
+namespace Pdfkucult
 {
     internal static class Program
     {
