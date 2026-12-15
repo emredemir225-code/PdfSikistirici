@@ -57,13 +57,9 @@ namespace PdfSikistirici
         private void Form1_DragEnter(object sender, DragEventArgs e)
         {
             if (e.Data != null && e.Data.GetDataPresent(DataFormats.FileDrop))
-            {
                 e.Effect = DragDropEffects.Copy;
-            }
             else
-            {
                 e.Effect = DragDropEffects.None;
-            }
         }
 
         private void Form1_DragDrop(object sender, DragEventArgs e)
@@ -76,13 +72,9 @@ namespace PdfSikistirici
             foreach (string yol in suruklenenYollar)
             {
                 if (Directory.Exists(yol))
-                {
                     bulunanPdfler.AddRange(Directory.GetFiles(yol, "*.pdf"));
-                }
                 else if (File.Exists(yol) && Path.GetExtension(yol).Equals(".pdf", StringComparison.OrdinalIgnoreCase))
-                {
                     bulunanPdfler.Add(yol);
-                }
             }
 
             ListeyiGuncelle(bulunanPdfler.ToArray());
@@ -211,9 +203,7 @@ namespace PdfSikistirici
                         if (oge is PdfReference referans && referans.Value is PdfDictionary xObject)
                         {
                             if (xObject.Elements.GetString("/Subtype") == "/Image")
-                            {
                                 GorseliOptimizeEt(xObject, kalite, maxBoyut);
-                            }
                         }
                     }
                 }
@@ -253,3 +243,21 @@ namespace PdfSikistirici
                     {
                         byte[] yeniBytes = sikistirilmisVeri.ToArray();
 
+                        if (yeniBytes.Length < hamVeri.Length)
+                        {
+                            gorselNesnesi.Stream.Value = yeniBytes;
+                            gorselNesnesi.Elements.SetInteger("/Width", yeniGenislik);
+                            gorselNesnesi.Elements.SetInteger("/Height", yeniYukseklik);
+                            gorselNesnesi.Elements.SetName("/ColorSpace", "/DeviceRGB");
+                            gorselNesnesi.Elements.SetInteger("/BitsPerComponent", 8);
+                        }
+                    }
+                }
+            }
+                catch
+                {
+                    // Hatalı veya şifreli görselleri atla
+                }
+            }
+        }
+    }
