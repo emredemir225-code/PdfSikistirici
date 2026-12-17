@@ -139,7 +139,7 @@ namespace Pdfkucult
                     string dosyaAdi = Path.GetFileName(mevcutDosya);
                     string kaynakKlasor = Path.GetDirectoryName(mevcutDosya);
 
-                    string hedefKlasor = Path.Combine(kaynakKlasor, Kucultulmus_PDFler");
+                    string hedefKlasor = Path.Combine(kaynakKlasor, "Kucultulmus_PDFler");
                     Directory.CreateDirectory(hedefKlasor);
                     string hedefDosya = Path.Combine(hedefKlasor, dosyaAdi);
 
@@ -179,7 +179,7 @@ namespace Pdfkucult
             btnSikistir.Enabled = true;
             btnDosyaSec.Enabled = true;
             btnKlasorSec.Enabled = true;
-            MessageBox.Show("Sıkıştırma tamamlandı!\nDosyalar kaynak dizindeki 'Kucultulmus_PDFler' klasörüne kaydedildi.", "Tamamlandı", MessageBoxButtons.OK, MessageBoxIcon.Information);
+            MessageBox.Show("Sıkıştırma tamamlandı!\nDosyalar kaynak dizindeki "Kucultulmus_PDFler" klasörüne kaydedildi.", "Tamamlandı", MessageBoxButtons.OK, MessageBoxIcon.Information);
         }
 
         private void PdfSikistir(string kaynakYol, string hedefYol, int kalite, int maxBoyut)
