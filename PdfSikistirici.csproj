@@ -14,5 +14,10 @@
     <PackageReference Include="PDFsharp" Version="6.1.1" />
     <PackageReference Include="SkiaSharp" Version="2.88.8" />
     <PackageReference Include="SkiaSharp.NativeAssets.Win32" Version="2.88.8" />
+    <PackageReference Include="PdfSharp" Version="..." />
+    <PackageReference Include="SkiaSharp" Version="..." />
+    <PackageReference Include="Velopack" Version="0.0.1053" />
+
+
   </ItemGroup>
 </Project>
