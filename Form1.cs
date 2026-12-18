@@ -9,7 +9,7 @@ using PdfSharp.Pdf.Advanced;
 using PdfSharp.Pdf.IO;
 using SkiaSharp;
 
-namespace Pdfkucult
+namespace PdfKucult
 {
     public partial class Form1 : Form
     {
