@@ -38,8 +38,7 @@ jobs:
         run: |
           $tag = "${{ github.ref_name }}"
           $version = $tag.TrimStart('v')
-                   vpk pack --packId PdfKucult --packTitle "PDF Küçült" --packVersion $version --packDir ./publish --mainExe PdfKucult.exe --icon pdf.ico --runtime win-x64 --outputDir ./releases
-
+          vpk pack --packId PdfKucult --packTitle "PDF Küçült" --packVersion $version --packDir ./publish --mainExe PdfKucult.exe --icon pdf.ico --runtime win-x64 --outputDir ./releases
 
       - name: Upload Release Assets
         uses: softprops/action-gh-release@v2
