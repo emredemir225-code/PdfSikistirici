@@ -44,6 +44,16 @@ namespace PdfKucult
             this.FormBorderStyle = FormBorderStyle.FixedSingle;
             this.MaximizeBox = false;
             this.Controls.AddRange(new Control[] { txtBilgi, btnDosyaSec, btnKlasorSec, cmbSeviye, btnSikistir, pbIlerleme, lstLog });
+                        this.Text = "PDF Küçült (Tekli / Toplu / Sürükle-Bırak)";
+            this.ClientSize = new Size(495, 345);
+            this.FormBorderStyle = FormBorderStyle.FixedSingle;
+            this.MaximizeBox = false;
+            this.Icon = Icon.ExtractAssociatedIcon(Application.ExecutablePath); // <-- Tam buraya ekleyin
+            this.Controls.AddRange(new Control[] { txtBilgi, btnDosyaSec, btnKlasorSec, cmbSeviye, btnSikistir, pbIlerleme, lstLog });
+        }
+    }
+}
+
         }
     }
 }
