@@ -5,7 +5,8 @@ namespace PdfSikistirici
 {
     internal static class Program
     {
-        private const string GitHubRepoUrl = "https://github.com";
+        private const string GitHubRepoUrl = "https://github.com/emredemir225-code/PdfSikistirici";
+
 
         [STAThread]
         static void Main()
