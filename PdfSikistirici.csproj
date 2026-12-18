@@ -1,26 +1,27 @@
-
 <Project Sdk="Microsoft.NET.Sdk">
-  <PropertyGroup>
-  <OutputType>WinExe</OutputType>
-  <TargetFramework>net8.0-windows</TargetFramework>
-  <Nullable>enable</Nullable>
-  <UseWindowsForms>true</UseWindowsForms>
-  <ImplicitUsings>enable</ImplicitUsings>
-  
-  <!-- Windows 10 0x80131506 çökmesini önleyen ayarlar -->
-  <PublishReadyToRun>false</PublishReadyToRun>
-  <TieredCompilation>false</TieredCompilation>
-</PropertyGroup>
 
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+
+    <!-- Uygulama ve Kısayol İsimleri -->
+    <AssemblyName>PdfKucult</AssemblyName>
+    <Product>PDF Küçült</Product>
+    <Title>PDF Küçült</Title>
+
+    <!-- Windows 10 0x80131506 çökmesini önleyen ayarlar -->
+    <PublishReadyToRun>false</PublishReadyToRun>
+    <TieredCompilation>false</TieredCompilation>
+  </PropertyGroup>
 
   <ItemGroup>
     <PackageReference Include="PDFsharp" Version="6.1.1" />
     <PackageReference Include="SkiaSharp" Version="2.88.8" />
     <PackageReference Include="SkiaSharp.NativeAssets.Win32" Version="2.88.8" />
-    <PackageReference Include="PdfSharp" Version="..." />
-    <PackageReference Include="SkiaSharp" Version="..." />
     <PackageReference Include="Velopack" Version="0.0.1053" />
-
-
   </ItemGroup>
+
 </Project>
