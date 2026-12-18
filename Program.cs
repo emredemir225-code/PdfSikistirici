@@ -1,11 +1,11 @@
 using Velopack;
 using Velopack.Sources;
 
-namespace PdfKucult
+namespace PdfSikistirici
 {
     internal static class Program
     {
-        private const string GitHubRepoUrl = "https://github.com/emredemir225-code/PdfSikistirici";
+        private const string GitHubRepoUrl = "https://github.com";
 
         [STAThread]
         static void Main()
@@ -33,7 +33,7 @@ namespace PdfKucult
                     var result = MessageBox.Show(
                         $"Yeni sürüm ({newVersion.TargetFullRelease.Version}) bulundu!\n" +
                         "Güncelleme indirilip uygulama yeniden başlatılsın mı?",
-                        "Güncelleme Mevcut - Pdf Sıkıştırıcı",
+                        "Güncelleme Mevcut - PDF Küçült",
                         MessageBoxButtons.YesNo,
                         MessageBoxIcon.Information);
 
@@ -46,7 +46,11 @@ namespace PdfKucult
             }
             catch
             {
-                // Güncelleme kontrolü sırasındaki ağ/sunucu hataları programın açılmasını engellemesin
+                MessageBox.Show(
+                    "Güncelleme sunucusuna bağlanamadı. Kontrol Sağlanamadı.",
+                    "Güncelleme Kontrolü - PDF Küçült",
+                    MessageBoxButtons.OK,
+                    MessageBoxIcon.Warning);
             }
         }
     }
