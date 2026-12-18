@@ -38,7 +38,7 @@ jobs:
         run: |
           $tag = "${{ github.ref_name }}"
           $version = $tag.TrimStart('v')
-          vpk pack --packId PdfSikistirici --packVersion $version --packDir ./publish --mainExe PdfSikistirici.exe --runtime win-x64 --outputDir ./releases
+          vpk pack --packId PdfKucult --packVersion $version --packDir ./publish --mainExe PdfKucult.exe --runtime win-x64 --outputDir ./releases
 
       - name: Upload Release Assets
         uses: softprops/action-gh-release@v2
@@ -46,4 +46,4 @@ jobs:
         with:
           files: |
             ./releases/*
-            ./standalone/PdfSikistirici.exe
+            ./standalone/PdfKucult.exe
