@@ -39,7 +39,7 @@ namespace PdfKucult
             this.DragEnter += new DragEventHandler(this.Form1_DragEnter);
             this.DragDrop += new DragEventHandler(this.Form1_DragDrop);
 
-            this.Text = "PDF Sıkıştırıcı (Tekli / Toplu / Sürükle-Bırak)";
+            this.Text = "PDF Küçült (Tekli / Toplu / Sürükle-Bırak)";
             this.ClientSize = new Size(495, 345);
             this.FormBorderStyle = FormBorderStyle.FixedSingle;
             this.MaximizeBox = false;
