@@ -1,7 +1,7 @@
 using Velopack;
 using Velopack.Sources;
 
-namespace PdfSikistirici
+namespace PdfKucult
 {
     internal static class Program
     {
