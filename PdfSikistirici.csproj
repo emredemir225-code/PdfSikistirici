@@ -11,6 +11,7 @@
     <AssemblyName>PdfKucult</AssemblyName>
     <Product>PDF Küçült</Product>
     <Title>PDF Küçült</Title>
+    <ApplicationIcon>pdf.ico</ApplicationIcon>
 
     <!-- Windows 10 0x80131506 çökmesini önleyen ayarlar -->
     <PublishReadyToRun>false</PublishReadyToRun>
